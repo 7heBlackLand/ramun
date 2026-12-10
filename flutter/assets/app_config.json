@@ -1,0 +1,139 @@
+{
+  "app": {
+    "name": "Al-Shefa Physiotherapy Center",
+    "name_bn": "আল-শেফা ফিজিওথেরাপি সেন্টার",
+    "version": "1.0.0"
+  },
+  "theme": {
+    "canvas_dark": "#0B1E22",
+    "canvas_teal": "#102A2E",
+    "hud_teal": "#18A999",
+    "hud_cyan": "#26A6A8",
+    "gold": "#D4AF37",
+    "papyrus": "#F3EAD8",
+    "papyrus_alt": "#EFE5CE",
+    "ink": "#1F2421",
+    "ink_soft": "#4A463F",
+    "alert_red": "#E5484D",
+    "ok_green": "#2F9E6E"
+  },
+  "fees": {
+    "currency": "BDT",
+    "symbol": "৳",
+    "default_session_fee": 250,
+    "assessment_fee": 500
+  },
+  "sync": {
+    "aspcenter_endpoint": "",
+    "enabled": false,
+    "auto_backup_minutes": 30
+  },
+  "roles": {
+    "admin": {
+      "label": "ADMIN",
+      "label_bn": "অ্যাডমিন",
+      "pin": "1111",
+      "permissions": ["*"]
+    },
+    "receptionist": {
+      "label": "RECEPTIONIST",
+      "label_bn": "রিসেপশনিস্ট",
+      "pin": "2222",
+      "permissions": [
+        "patients.view",
+        "patients.create",
+        "queue.manage",
+        "billing.collect",
+        "billing.due",
+        "cash.close",
+        "backup.local"
+      ]
+    },
+    "therapist": {
+      "label": "THERAPIST",
+      "label_bn": "থেরাপিস্ট",
+      "pin": "3333",
+      "permissions": [
+        "queue.view",
+        "treatment.view",
+        "treatment.complete",
+        "protocol.view",
+        "research.view"
+      ]
+    }
+  },
+  "dashboard_items": [
+    {
+      "id": "registration",
+      "title": "New Patient",
+      "title_bn": "নতুন রোগী",
+      "icon": "person_add",
+      "module": "registration",
+      "roles": ["admin", "receptionist"]
+    },
+    {
+      "id": "patients",
+      "title": "Patient Accounts",
+      "title_bn": "রোগী অ্যাকাউন্ট",
+      "icon": "groups",
+      "module": "patients",
+      "roles": ["admin", "receptionist"]
+    },
+    {
+      "id": "queue",
+      "title": "Live Queue",
+      "title_bn": "লাইভ কিউ",
+      "icon": "queue",
+      "module": "queue",
+      "roles": ["admin", "receptionist", "therapist"]
+    },
+    {
+      "id": "treatment",
+      "title": "My Treatments",
+      "title_bn": "আমার ট্রিটমেন্ট",
+      "icon": "medical_services",
+      "module": "treatment",
+      "roles": ["admin", "therapist"]
+    },
+    {
+      "id": "accounts",
+      "title": "Accounts & Cash",
+      "title_bn": "হিসাব ও ক্যাশ",
+      "icon": "account_balance_wallet",
+      "module": "accounts",
+      "roles": ["admin", "receptionist"]
+    },
+    {
+      "id": "protocols",
+      "title": "Protocol Library",
+      "title_bn": "প্রোটোকল লাইব্রেরি",
+      "icon": "menu_book",
+      "module": "protocols",
+      "roles": ["admin", "receptionist", "therapist"]
+    },
+    {
+      "id": "research",
+      "title": "Research Lab",
+      "title_bn": "রিসার্চ ল্যাব",
+      "icon": "science",
+      "module": "research",
+      "roles": ["admin", "therapist"]
+    },
+    {
+      "id": "backup",
+      "title": "Backup & Sync",
+      "title_bn": "ব্যাকআপ ও সিঙ্ক",
+      "icon": "cloud_sync",
+      "module": "backup",
+      "roles": ["admin"]
+    },
+    {
+      "id": "staff",
+      "title": "Staff & Roles",
+      "title_bn": "স্টাফ ও রোল",
+      "icon": "badge",
+      "module": "staff",
+      "roles": ["admin"]
+    }
+  ]
+}

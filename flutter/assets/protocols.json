@@ -1,0 +1,235 @@
+{
+  "protocols": [
+    {
+      "id": "stroke_foot_drop",
+      "title_en": "Stroke Foot Drop",
+      "title_bn": "স্ট্রোক ফুট ড্রপ",
+      "diagnosis": "Foot Drop (Post-CVA / Peroneal Nerve Palsy)",
+      "default_fee": 250,
+      "overview": {
+        "en": "Foot drop after stroke is caused by weakness of the dorsiflexors (tibialis anterior, extensor digitorum longus) due to upper motor neuron lesion. Goals: prevent contracture, restore ankle dorsiflexion, improve heel strike, and reduce falls with a staged motor-relearning program combining e-stim, facilitation, and gait retraining.",
+        "bn": "স্ট্রোকের পর ফুট ড্রপ হয় ডরসিফ্লেক্সর পেশি (টিবিয়ালিস অ্যান্টেরিয়র, এক্সটেনসর ডিজিটোরাম লংগাস) দুর্বলতার কারণে। লক্ষ্য: কন্ট্রাকচার প্রতিরোধ, অ্যাঙ্কেল ডরসিফ্লেক্সন পুনরুদ্ধার, হিল স্ট্রাইক উন্নত করা এবং পড়ে যাওয়ার ঝুঁকি কমানো — ই-স্টিম, ফ্যাসিলিটেশন ও গেইট রিট্রেনিংয়ের সমন্বয়ে ধাপে ধাপে চিকিৎসা।"
+      },
+      "exercises": [
+        {
+          "title_en": "Ankle Dorsiflexion (Active-Assisted)",
+          "title_bn": "অ্যাঙ্কেল ডরসিফ্লেক্সন (অ্যাক্টিভ-অ্যাসিস্টেড)",
+          "protocol_en": "Seated, band around forefoot, pull toes toward shin, hold 3s, slow return. Keep knee still.",
+          "protocol_bn": "বসা অবস্থায় ফোরফুটে ব্যান্ড, পায়ের আঙুল শিনের দিকে টানুন, ৩ সেকেন্ড ধরে রাখুন, ধীরে ছাড়ুন। হাঁটু স্থির রাখুন।",
+          "dose": "3 x 12 reps, 2/day"
+        },
+        {
+          "title_en": "Heel-to-Toe Tilt on Wedge",
+          "title_bn": "ওয়েজে হিল-টু-টো টিল্ট",
+          "protocol_en": "Stand holding support, tilt forward onto toes then rock back onto heels for dorsiflexion loading.",
+          "protocol_bn": "সাপোর্ট ধরে দাঁড়িয়ে পায়ের আঙুলের দিকে ঝুঁকুন, তারপর হিলের দিকে দোল দিয়ে ডরসিফ্লেক্সন লোড দিন।",
+          "dose": "3 x 10 reps, 1/day"
+        },
+        {
+          "title_en": "Step-Through Gait Practice",
+          "title_bn": "স্টেপ-থ্রু গেইট প্র্যাকটিস",
+          "protocol_en": "Marked floor lines; clear the foot, land on heel, roll through. Use parallel bars or rail.",
+          "protocol_bn": "মেঝেতে দাগ দিয়ে পা উঁচু করে হিলে রাখুন, তারপর গড়িয়ে যান। প্যারালাল বার বা রেল ব্যবহার করুন।",
+          "dose": "3 x 10 m, 2/day"
+        },
+        {
+          "title_en": "Toe Spread & Extensor Facilitation",
+          "title_bn": "টো স্প্রেড ও এক্সটেনসর ফ্যাসিলিটেশন",
+          "protocol_en": "Quick stretch to dorsum, tap tibialis anterior, then active toe lift and spread.",
+          "protocol_bn": "পায়ের পিঠে দ্রুত স্ট্রেচ, টিবিয়ালিস অ্যান্টেরিয়রে ট্যাপ, তারপর সক্রিয়ভাবে আঙুল তোলা ও ছড়ানো।",
+          "dose": "3 x 15 reps, 2/day"
+        }
+      ],
+      "modalities": [
+        {
+          "name": "EMS (Faradic-type) - Tibialis Anterior",
+          "settings": "Pulse 200-300 µs, Frequency 30-50 Hz, Intensity to visible dorsiflexion, 10-15 min",
+          "electrode_en": "Active pad over motor point of tibialis anterior (2-3 cm lateral to tibial crest, upper third). Return pad over peroneal group / lateral lower leg.",
+          "electrode_bn": "অ্যাক্টিভ প্যাড টিবিয়ালিস অ্যান্টেরিয়রের মোটর পয়েন্টে (টিবিয়াল ক্রেস্টের ২-৩ সেমি পাশে, উপরের এক-তৃতীয়াংশ)। রিটার্ন প্যাড পেরোনিয়াল গ্রুপ / নিচের পায়ের বাইরের দিকে।"
+        },
+        {
+          "name": "NMES Gait-Synchronized",
+          "settings": "Swing-phase triggered, 25-40 Hz, ramp 0.5-1s, 15-20 min",
+          "electrode_en": "Same motor point placement; sync to heel-off/swing phase if device supports.",
+          "electrode_bn": "একই মোটর পয়েন্টে; ডিভাইস সাপোর্ট করলে হিল-অফ/সুইং ফেজের সাথে সিঙ্ক করুন।"
+        }
+      ],
+      "red_flags": [
+        {
+          "en": "Sudden new weakness, facial droop, or speech change — suspect new stroke, refer immediately.",
+          "bn": "হঠাৎ নতুন দুর্বলতা, মুখ বেঁকে যাওয়া বা কথা বলতে সমস্যা — নতুন স্ট্রোক সন্দেহে দ্রুত রেফার করুন।"
+        },
+        {
+          "en": "Severe calf pain/swelling with redness — rule out DVT before any e-stim or massage.",
+          "bn": "তীব্র কাফ ব্যথা/ফোলা ও লালচে ভাব — ই-স্টিম বা ম্যাসাজের আগে DVT বাদ দিন।"
+        },
+        {
+          "en": "Skin breakdown or sensory loss over electrode sites — avoid e-stim on insensate skin.",
+          "bn": "ইলেকট্রোড স্থানে ত্বক ভাঙা বা সংবেদনশীলতা হ্রাস — সংবেদনহীন ত্বকে ই-স্টিম এড়িয়ে চলুন।"
+        },
+        {
+          "en": "Uncontrolled epilepsy or cardiac pacemaker — avoid high-intensity e-stim; consult physician.",
+          "bn": "অনিয়ন্ত্রিত মৃগী বা কার্ডিয়াক পেসমেকার — উচ্চ তীব্রতার ই-স্টিম এড়িয়ে চলুন; চিকিৎসকের পরামর্শ নিন।"
+        }
+      ],
+      "home_chart": {
+        "en": "Daily: ankle pumps 3x20, band dorsiflexion 3x12, heel-toe rocking 3x10, walk 10 min with safe support. Use an ankle-foot orthosis during walking if instructed by your therapist. Report any new weakness or fall immediately.",
+        "bn": "প্রতিদিন: অ্যাঙ্কেল পাম্প ৩x২০, ব্যান্ড ডরসিফ্লেক্সন ৩x১২, হিল-টো রকিং ৩x১০, নিরাপদ সাপোর্ট নিয়ে ১০ মিনিট হাঁটা। থেরাপিস্টের নির্দেশে হাঁটার সময় AFO ব্যবহার করুন। নতুন দুর্বলতা বা পড়ে গেলে সাথে সাথে জানান।"
+      }
+    },
+    {
+      "id": "patella_fracture_knee_stiffness",
+      "title_en": "Patella Fracture Knee Stiffness",
+      "title_bn": "প্যাটেলা ফ্র্যাকচার হাঁটু জ্যামিতি",
+      "diagnosis": "Post Patella Fracture Knee Stiffness (Post-ORIF)",
+      "default_fee": 300,
+      "overview": {
+        "en": "Post-fracture knee stiffness results from immobilization, capsular tightness, and quadriceps inhibition. After surgical clearance, the plan restores extension first, then flexion, rebuilds quadriceps (especially VMO), and normalizes patellar glide. Patellar mobilization and progressive loading are central.",
+        "bn": "ফ্র্যাকচারের পর হাঁটু জ্যামিতি হয় ইমোবিলাইজেশন, ক্যাপসুলার টাইটনেস ও কোয়াড্রিসেপস ইনহিবিশনের কারণে। সার্জিক্যাল ক্লিয়ারেন্সের পর প্রথমে এক্সটেনশন, তারপর ফ্লেক্সন পুনরুদ্ধার, কোয়াড্রিসেপস (বিশেষত VMO) পুনর্গঠন এবং প্যাটেলার গ্লাইড স্বাভাবিক করা হয়। প্যাটেলার মোবিলাইজেশন ও প্রগ্রেসিভ লোডিং মূল।"
+      },
+      "exercises": [
+        {
+          "title_en": "Quadriceps Isometric Set",
+          "title_bn": "কোয়াড্রিসেপস আইসোমেট্রিক সেট",
+          "protocol_en": "Long-sitting, press knee down into towel roll, hold 5s. Ensure patella moves up.",
+          "protocol_bn": "লম্বা বসা, হাঁটু টাওয়েল রোলের উপর চাপ দিন, ৫ সেকেন্ড ধরে রাখুন। প্যাটেলা উপরে ওঠে কিনা দেখুন।",
+          "dose": "10 x 5s, 3/day"
+        },
+        {
+          "title_en": "Patellar Glide (Medial/Lateral/Superior)",
+          "title_bn": "প্যাটেলার গ্লাইড (মিডিয়াল/ল্যাটেরাল/সুপিরিয়র)",
+          "protocol_en": "Relaxed knee, thumb-web glides in each direction, grade II-III, 30s each.",
+          "protocol_bn": "হাঁটু শিথিল রেখে প্রতিটি দিকে থাম্ব-ওয়েব গ্লাইড, গ্রেড II-III, প্রতিটি ৩০ সেকেন্ড।",
+          "dose": "3 directions x 2 min, 1/day"
+        },
+        {
+          "title_en": "Heel Slide for Knee Flexion",
+          "title_bn": "হাঁটু ফ্লেক্সনের জন্য হিল স্লাইড",
+          "protocol_en": "Supine, slide heel toward buttock to tolerated flexion, hold 5s at end-range.",
+          "protocol_bn": "চিত হয়ে হিল নিতম্বের দিকে স্লাইড করে সহনীয় ফ্লেক্সন, শেষ সীমায় ৫ সেকেন্ড ধরে রাখুন।",
+          "dose": "3 x 10, 2/day"
+        },
+        {
+          "title_en": "Terminal Knee Extension (TKE) with Band",
+          "title_bn": "ব্যান্ড দিয়ে টার্মিনাল নি এক্সটেনশন (TKE)",
+          "protocol_en": "Band behind knee, straighten last 30 degrees against resistance, hold 2s.",
+          "protocol_bn": "হাঁটুর পিছনে ব্যান্ড, শেষ ৩০ ডিগ্রি প্রতিরোধের বিরুদ্ধে সোজা করুন, ২ সেকেন্ড ধরে রাখুন।",
+          "dose": "3 x 12, 1/day"
+        }
+      ],
+      "modalities": [
+        {
+          "name": "IFT (Interferential Therapy) - Knee",
+          "settings": "Carrier 4000 Hz, beat 80-100 Hz acute / 10-20 Hz chronic, 15 min",
+          "electrode_en": "Four pads in cross-fire around the knee: two above (medial/lateral distal thigh) and two below (medial/lateral proximal leg). Keep joint space between pads.",
+          "electrode_bn": "হাঁটুর চারপাশে ক্রস-ফায়ার পদ্ধতিতে চারটি প্যাড: দুটি উপরে (মিডিয়াল/ল্যাটেরাল ডিস্টাল থাই) ও দুটি নিচে (মিডিয়াল/ল্যাটেরাল প্রক্সিমাল লেগ)। প্যাডের মাঝে জয়েন্ট স্পেস রাখুন।"
+        },
+        {
+          "name": "Ultrasound (UST) - Peripatellar",
+          "settings": "1 MHz continuous 0.8-1.2 W/cm² or 3 MHz pulsed, 5-8 min",
+          "electrode_en": "Move sound head in slow circles around the patellar margins and medial/lateral retinaculum.",
+          "electrode_bn": "সাউন্ড হেড প্যাটেলার প্রান্ত ও মিডিয়াল/ল্যাটেরাল রেটিনাকুলামের চারপাশে ধীরে বৃত্তাকারে ঘোরান।"
+        }
+      ],
+      "red_flags": [
+        {
+          "en": "Hardware failure, sudden give-way, or inability to actively straighten the knee — urgent orthopedic review.",
+          "bn": "হার্ডওয়্যার ব্যর্থতা, হঠাৎ হাঁটু ভেঙে পড়া বা সক্রিয়ভাবে সোজা করতে না পারা — জরুরি অর্থোপেডিক রিভিউ।"
+        },
+        {
+          "en": "Hot, swollen, red knee with fever — rule out infection before therapy.",
+          "bn": "জ্বরসহ গরম, ফোলা, লাল হাঁটু — থেরাপির আগে ইনফেকশন বাদ দিন।"
+        },
+        {
+          "en": "New calf swelling/pain — screen for DVT.",
+          "bn": "নতুন কাফ ফোলা/ব্যথা — DVT স্ক্রিন করুন।"
+        },
+        {
+          "en": "Aggressive forced flexion early post-ORIF can re-displace fracture — respect surgeon's protocol.",
+          "bn": "ORIF-এর শুরুতেই জোরপূর্বক ফ্লেক্সন ফ্র্যাকচার পুনরায় সরিয়ে দিতে পারে — সার্জনের প্রোটোকল মানুন।"
+        }
+      ],
+      "home_chart": {
+        "en": "Daily: quad sets 10x5s x3, heel slides 3x10 x2, straight-leg raises 3x10, patellar self-mobilization 5 min. Use ice 15 min after exercise. Never force flexion beyond comfortable range; follow surgeon's weight-bearing orders.",
+        "bn": "প্রতিদিন: কোয়াড সেট ১০x৫সে x৩, হিল স্লাইড ৩x১০ x২, স্ট্রেট-লেগ রেইজ ৩x১০, প্যাটেলার সেল্ফ-মোবিলাইজেশন ৫ মিনিট। ব্যায়ামের পর ১৫ মিনিট বরফ দিন। আরামদায়ক সীমার বাইরে ফ্লেক্সন জোর করবেন না; সার্জনের ওয়েট-বিয়ারিং নির্দেশনা মানুন।"
+      }
+    },
+    {
+      "id": "sciatica",
+      "title_en": "Sciatica",
+      "title_bn": "সায়াটিকা",
+      "diagnosis": "Lumbar Radiculopathy / Sciatica",
+      "default_fee": 300,
+      "overview": {
+        "en": "Sciatica is radiating leg pain along the sciatic distribution, often from lumbar disc herniation or foraminal stenosis. Management reduces nerve irritation through directional preference exercises (often extension), neural mobilization, core stabilization, and modalities for pain modulation. Monitor for progressive neurological deficit.",
+        "bn": "সায়াটিকা হলো সায়াটিক স্নায়ুর অঞ্চলে পায়ে ছড়িয়ে যাওয়া ব্যথা, সাধারণত লাম্বার ডিস্ক হার্নিয়েশন বা ফোরামিনাল স্টেনোসিস থেকে। চিকিৎসায় ডিরেকশনাল প্রেফারেন্স ব্যায়াম (প্রায়ই এক্সটেনশন), নিউরাল মোবিলাইজেশন, কোর স্ট্যাবিলাইজেশন ও ব্যথা নিয়ন্ত্রণে মোডালিটি ব্যবহার করা হয়। প্রগ্রেসিভ নিউরোলজিক্যাল ডেফিসিট মনিটর করুন।"
+      },
+      "exercises": [
+        {
+          "title_en": "Prone Press-Up (McKenzie Extension)",
+          "title_bn": "প্রোন প্রেস-আপ (ম্যাকেঞ্জি এক্সটেনশন)",
+          "protocol_en": "Prone, press upper body up while hips stay down. Stop if leg pain moves toward the spine (good sign).",
+          "protocol_bn": "উপুড় হয়ে হিপ নিচে রেখে উপরের শরীর চাপ দিয়ে তুলুন। পায়ের ব্যথা মেরুদণ্ডের দিকে সরলে (ভালো লক্ষণ) চালিয়ে যান।",
+          "dose": "10 reps, every 2-3 hours"
+        },
+        {
+          "title_en": "Sciatic Nerve Glide",
+          "title_bn": "সায়াটিক নার্ভ গ্লাইড",
+          "protocol_en": "Supine, bend knee then gently straighten while dorsiflexing ankle — smooth oscillation, no sharp pain.",
+          "protocol_bn": "চিত হয়ে হাঁটু বাঁকিয়ে তারপর ধীরে সোজা করুন ও গোড়ালি ডরসিফ্লেক্স করুন — মসৃণ দোলন, তীক্ষ্ণ ব্যথা নয়।",
+          "dose": "2 x 15 slow reps, 1/day"
+        },
+        {
+          "title_en": "Core Stabilization (Dead Bug)",
+          "title_bn": "কোর স্ট্যাবিলাইজেশন (ডেড বাগ)",
+          "protocol_en": "Supine, lower back neutral, extend opposite arm and leg slowly while breathing.",
+          "protocol_bn": "চিত হয়ে কোমর নিউট্রাল রাখুন, শ্বাস নিতে নিতে বিপরীত হাত ও পা ধীরে প্রসারিত করুন।",
+          "dose": "3 x 8 each side, 1/day"
+        },
+        {
+          "title_en": "Hip Hinge / Glute Bridge",
+          "title_bn": "হিপ হিঞ্জ / গ্লুট ব্রিজ",
+          "protocol_en": "Bridge up squeezing glutes, avoid arching lower back; progress to hip hinge with light load.",
+          "protocol_bn": "গ্লুট চেপে ব্রিজ করুন, কোমর বাঁকাবেন না; হালকা লোডে হিপ হিঞ্জে অগ্রগতি করুন।",
+          "dose": "3 x 12, 1/day"
+        }
+      ],
+      "modalities": [
+        {
+          "name": "IFT (Interferential Therapy) - Lumbar",
+          "settings": "Carrier 4000 Hz, beat 90-100 Hz acute / 20 Hz chronic, 15-20 min",
+          "electrode_en": "Two pads paraspinal at L3-L5 and two pads over the gluteal/sciatic distribution on the affected side, cross-fire.",
+          "electrode_bn": "L3-L5 প্যারাস্পাইনালে দুটি প্যাড এবং আক্রান্ত দিকে গ্লুটিয়াল/সায়াটিক অঞ্চলে দুটি প্যাড, ক্রস-ফায়ার।"
+        },
+        {
+          "name": "TENS (Conventional)",
+          "settings": "Pulse 100 µs, Frequency 80-120 Hz, comfortable tingling, 20-30 min",
+          "electrode_en": "Pads over the painful dermatome / sciatic path (buttock to posterior thigh).",
+          "electrode_bn": "ব্যথাযুক্ত ডার্মাটোম / সায়াটিক পথে (নিতম্ব থেকে পেছনের থাই) প্যাড বসান।"
+        }
+      ],
+      "red_flags": [
+        {
+          "en": "Cauda equina red flags: saddle numbness, bowel/bladder dysfunction, bilateral leg weakness — emergency referral.",
+          "bn": "কডা ইকুইনা রেড ফ্ল্যাগ: স্যাডল এলাকায় অসাড়তা, মল/মূত্র নিয়ন্ত্রণে সমস্যা, দুই পায়ে দুর্বলতা — জরুরি রেফারেল।"
+        },
+        {
+          "en": "Progressive motor weakness (foot drop, quadriceps weakness) — urgent medical review.",
+          "bn": "প্রগ্রেসিভ মোটর দুর্বলতা (ফুট ড্রপ, কোয়াড্রিসেপস দুর্বলতা) — জরুরি মেডিকেল রিভিউ।"
+        },
+        {
+          "en": "Unexplained weight loss, night pain, fever, cancer history — screen for serious pathology.",
+          "bn": "অব্যাখ্যাত ওজন হ্রাস, রাতের ব্যথা, জ্বর, ক্যান্সারের ইতিহাস — গুরুতর প্যাথলজি স্ক্রিন করুন।"
+        },
+        {
+          "en": "Pain that worsens with every direction or unrelenting rest pain — avoid aggressive loading.",
+          "bn": "প্রতিটি দিকে ব্যথা বাড়লে বা বিশ্রামেও নিরন্তর ব্যথা — আগ্রাসী লোডিং এড়িয়ে চলুন।"
+        }
+      ],
+      "home_chart": {
+        "en": "Daily: press-ups 10 reps every 2-3 h, nerve glides 2x15, dead bug 3x8/side, walk 15 min. Avoid prolonged sitting and heavy lifting. Keep a pain diary; report new numbness, weakness, or bladder/bowel changes immediately.",
+        "bn": "প্রতিদিন: প্রেস-আপ প্রতি ২-৩ ঘণ্টায় ১০ বার, নার্ভ গ্লাইড ২x১৫, ডেড বাগ ৩x৮/পাশ, ১৫ মিনিট হাঁটা। দীর্ঘক্ষণ বসা ও ভারী lifting এড়িয়ে চলুন। ব্যথার ডায়েরি রাখুন; নতুন অসাড়তা, দুর্বলতা বা মল/মূত্র পরিবর্তন হলে সাথে সাথে জানান।"
+      }
+    }
+  ]
+}
